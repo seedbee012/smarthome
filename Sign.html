@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup Form</title>
+  <link rel="stylesheet" href="Sign.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h1 id="title">Sign Up</h1>
+      <form id="form">
+        <div class="input-group">
+          <div class="input-field" id="nameField">
+            <input type="text" id="name" placeholder="Name" />
+          </div>
+          <div class="input-field">
+            <input type="email" id="email" placeholder="Email" required />
+          </div>
+          <div class="input-field">
+            <input type="password" id="password" placeholder="Password" required />
+          </div>
+        </div>
+        <p>Forgot password? <a href="#">Click Here!</a></p>
+        <div class="btn-field">
+          <button type="button" id="signupBtn">Sign Up</button>
+          <button type="button" id="loginBtn" class="disable">Login</button>
+        </div>
+      </form>
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <script src="Sign.js"></script>
+  <script src="Home.js"></script>
+</body>
+</html>

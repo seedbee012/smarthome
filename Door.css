@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: radial-gradient(circle at top, #001a33, #000814 80%);
+  font-family: 'Orbitron', sans-serif;
+  overflow: hidden;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: white;
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #333;
+  color: white;
+}
+
+
+.container {
+  text-align: center;
+  color: #00eaff;
+}
+
+h1 {
+  text-shadow: 0 0 15px #00eaff, 0 0 30px #0088ff;
+  margin-bottom: 30px;
+}
+
+/* ---- Futuristic Door ---- */
+.door-frame {
+  width: 200px;
+  height: 340px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 3px solid #00eaff;
+  border-radius: 15px;
+  box-shadow: 0 0 25px #00eaff, inset 0 0 30px rgba(0, 255, 255, 0.1);
+  margin: 40px auto;
+  perspective: 1000px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Door panel with glowing metallic texture */
+.door {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #02101f 0%, #03445c 50%, #00bcd4 100%);
+  transform-origin: left center;
+  transition: transform 1.2s ease-in-out;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: inset 0 0 15px #00eaff, 0 0 40px rgba(0, 255, 255, 0.3);
+}
+
+/* Futuristic glowing edge lines */
+.door::before,
+.door::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  left: 0;
+  background: linear-gradient(90deg, transparent, #00ffff, transparent);
+  animation: scan 3s infinite;
+  opacity: 0.6;
+}
+
+.door::before {
+  top: 20%;
+}
+.door::after {
+  top: 70%;
+}
+
+@keyframes scan {
+  0% { opacity: 0.2; transform: scaleX(0); }
+  50% { opacity: 1; transform: scaleX(1); }
+  100% { opacity: 0.2; transform: scaleX(0); }
+}
+
+/* Open door animation */
+.door.open {
+  transform: rotateY(-110deg);
+  box-shadow: 0 0 30px #00ffff, inset 0 0 25px #00ffff;
+}
+
+/* Handle styled like a digital sensor */
+.handle {
+  width: 28px;
+  height: 28px;
+  background: radial-gradient(circle, #00ffff, #0077aa);
+  border: 2px solid #00ffff;
+  border-radius: 50%;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 0 20px #00ffff, inset 0 0 10px #004455;
+}
+
+/* ---- Futuristic Passkey Panel ---- */
+.passkey-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.passkey-container.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#passInput {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 2px solid #00eaff;
+  background: rgba(0, 0, 0, 0.4);
+  color: #00eaff;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  box-shadow: inset 0 0 15px rgba(0, 238, 255, 0.3);
+}
+
+#passInput::placeholder {
+  color: #00aaff;
+}
+
+#passInput:focus {
+  box-shadow: 0 0 25px #00ffff, inset 0 0 20px #00eaff;
+}
+
+/* ---- Buttons ---- */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #00eaff, #00ffff);
+  color: #001a33;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px #00eaff, 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00ffff, #00bcd4);
+  box-shadow: 0 0 30px #00ffff, 0 0 40px rgba(0, 255, 255, 0.6);
+}
+
+button.secondary {
+  background: rgba(0, 0, 0, 0.4);
+  color: #00eaff;
+  border: 1px solid #00eaff;
+}
+
+button.secondary:hover {
+  background: #00eaff;
+  color: #000;
+}
+
+/* ---- Message ---- */
+#message {
+  margin-top: 20px;
+  font-weight: 500;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+}
+
+/* ---- Shake animation for wrong key ---- */
+.shake {
+  animation: shake 0.3s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+  75% { transform: translateX(-6px); }
+}

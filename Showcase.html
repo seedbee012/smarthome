@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Home</title>
+  <link rel="icon" type="image/png" href="Logo(removebg).png">
+  <link rel="stylesheet" href="Showcase.css">
+  <script src="Home.js" defer></script>
+  <script src="Showcase.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <img src="Logo(removebg).png" class="logo">
+
+  <div class="navbar">
+    <div class="hamburger-menu" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+          <div class="nav-links" id="nav-links">        <ul>    
+          <li><a class="active" href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Showcase.html">Showcase</a></li>
+          <li><a href="Contact.html">Contact Us</a></li>
+        </ul>
+        <div class="auth">
+          <button onclick="location.href='Sign.html'">Signup</button>
+          <button onclick="location.href='Log.html'">Login</button>
+        </div>
+        <div id="profileContainer"></div>
+      </div>
+      
+
+    </nav>
+    <h2>The Showcases: Click one</h2>
+    <br>
+    <main class="showcase-container">
+      <div class="card-1" onclick="window.location.href='door.html'">
+        <h4>Door</h4>
+      </div>
+      <div class="card-2" onclick="window.location.href='lights.html'">
+        <h4>Lights</h4>
+      </div>
+      <div class="card-3" onclick="window.location.href='ac.html'">
+        <h4>AC</h4>
+  
+  </div>
+    </div>
+</header>
+</body>
+</html>

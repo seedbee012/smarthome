@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Door Passkey</title>
+  <link rel="stylesheet" href="Passkey.css">
+</head>
+<body>
+  <a href="Door.html" class="back-btn">←</a>
+  <div class="container">
+    <h1>Change Door Passkey</h1>
+
+    <form id="passkeyForm">
+      <label>Enter Current Passkey</label>
+      <input type="password" id="currentPass" required>
+
+      <label>Enter New Passkey</label>
+      <input type="password" id="newPass" required>
+
+      <label>Confirm New Passkey</label>
+      <input type="password" id="confirmPass" required>
+
+      <button type="submit">Save New Passkey</button>
+    </form>
+
+    <p id="msg"></p>
+  </div>
+
+  <script src="Passkey.js"></script>
+</body>
+</html>

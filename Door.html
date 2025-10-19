@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Door System</title>
+  <link rel="stylesheet" href="Door.css" />
+</head>
+<body>
+  <a href="Showcase.html" class="back-btn">←</a>
+  <div class="container">
+    <h1 id="title">Smart Door Access</h1>
+
+    <div class="door-frame" id="doorFrame">
+      <div class="door">
+        <div class="handle"></div>
+      </div>
+    </div>
+
+    <div class="passkey-container" id="passPanel">
+      <input type="password" id="passInput" placeholder="Enter Access Code" />
+      <button id="unlockBtn">Unlock</button>
+      <button id="closeBtn" class="secondary">Close</button>
+      <button id="changePassBtn" class="secondary">Change Passkey</button>
+    </div>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="Door.js"></script>
+</body>
+</html>

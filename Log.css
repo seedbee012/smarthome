@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  .form-box h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .input-field input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: 0.3s;
+  }
+  
+  .input-field input:focus {
+    border-color: #4facfe;
+    outline: none;
+  }
+  
+  p {
+    font-size: 0.9em;
+    margin-bottom: 20px;
+  }
+  
+  p a {
+    color: #4facfe;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .btn-field {
+    display: flex;
+    justify-content: center;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4facfe;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: #00c6ff;
+  }
+  
+  #message {
+    margin-top: 10px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  /* 📱 Responsive */
+  @media (max-width: 480px) {
+    .container {
+      padding: 30px 20px;
+    }
+  
+    .form-box h1 {
+      font-size: 1.6em;
+    }
+  
+    .input-field input {
+      padding: 10px;
+      font-size: 0.95em;
+    }
+  
+    button {
+      font-size: 0.95em;
+    }
+  
+    p {
+      font-size: 0.85em;
+    }
+  }
+  
